@@ -1,0 +1,13 @@
+# Clock pin (12MHz oscillator) - Pin 35
+set_io clk 35
+
+
+# LEDs (Icebreaker 1.1a CORRECT PINS)
+set_io i0 20        #Button 1
+set_io i1 19        #Button 2
+set_io i1 18        #Button 3
+
+
+# LEDs (Icebreaker 1.1a CORRECT PINS)
+set_io led_r 11   # Red LED (D2)
+set_io led_g 37   # Green LED (D1)
